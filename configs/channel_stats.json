@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T02:01:23.401908+00:00",
+  "timestamp": "2026-12-23T08:12:03.716271+00:00",
   "channels": [
     {
       "url": "https://Rayan-Config.github.io/ALL",
@@ -31,11 +31,11 @@
         "total_configs": 1,
         "valid_configs": 1,
         "unique_configs": 1,
-        "avg_response_time": 3.05,
+        "avg_response_time": 4.13,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 95.42,
-        "last_success": "2026-12-23T01:53:13.802571+00:00",
+        "overall_score": 93.8,
+        "last_success": "2026-12-23T08:03:58.036516+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
@@ -77,11 +77,11 @@
         "total_configs": 1,
         "valid_configs": 1,
         "unique_configs": 1,
-        "avg_response_time": 0.28,
+        "avg_response_time": 0.83,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 99.58,
-        "last_success": "2026-12-23T02:01:10.980150+00:00",
+        "overall_score": 98.76,
+        "last_success": "2026-12-23T08:11:50.741926+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
